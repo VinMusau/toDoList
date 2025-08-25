@@ -23,7 +23,7 @@ public class Task {
         this.isDone = true;
     }
 
-    // A helpful method to display the task's state
+    //  method to display the task's state
     @Override
     public String toString() {
         return (isDone ? "[x] " : "[ ] ") + description;
